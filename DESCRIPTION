@@ -17,7 +17,7 @@ Suggests: parallel, snowfall
 Encoding: UTF-8
 RoxygenNote: 7.3.3
 NeedsCompilation: yes
-Packaged: 2025-10-27 00:04:35 UTC; john
+Packaged: 2025-10-27 00:56:42 UTC; john
 Author: John Zobolas [cre, aut] (<https://orcid.org/0000-0002-3609-8674>),
   Harald Binder [aut] (<https://orcid.org/0000-0002-5666-8662>)
 Maintainer: John Zobolas <bblodfon@gmail.com>
