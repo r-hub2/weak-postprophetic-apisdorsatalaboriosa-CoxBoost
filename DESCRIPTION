@@ -10,14 +10,14 @@ Authors@R: c(
   )
 Description: Provides routines for fitting Cox models by likelihood based
     boosting for a single endpoint or in presence of competing risks.
-License: GPL-2
+License: MIT + file LICENSE
 Depends: R (>= 3.6.0)
-Imports: Matrix, prodlim, survival
-Suggests: parallel, snowfall
+Imports: Matrix, survival
+Suggests: parallel, prodlim, snowfall
 Encoding: UTF-8
 RoxygenNote: 7.3.3
 NeedsCompilation: yes
-Packaged: 2025-10-27 00:56:42 UTC; john
+Packaged: 2025-11-12 10:53:32 UTC; john
 Author: John Zobolas [cre, aut] (<https://orcid.org/0000-0002-3609-8674>),
   Harald Binder [aut] (<https://orcid.org/0000-0002-5666-8662>)
 Maintainer: John Zobolas <bblodfon@gmail.com>
